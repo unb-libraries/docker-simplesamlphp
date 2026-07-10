@@ -14,13 +14,9 @@ RUN mv /build/config/authsources.php config/ && \
 
 # Container metadata.
 LABEL ca.unb.lib.generator="simplesamlphp" \
-  com.microscaling.docker.dockerfile="/Dockerfile" \
-  com.microscaling.license="MIT" \
-  org.label-schema.build-date=$BUILD_DATE \
-  org.label-schema.description="Image for local SAML authentication." \
-  org.label-schema.schema-version="1.0" \
-  org.label-schema.vcs-ref=$VCS_REF \
-  org.label-schema.vcs-url="https://github.com/unb-libraries/docker-simplesamlphp" \
-  org.label-schema.vendor="University of New Brunswick Libraries" \
-  org.label-schema.version=$VERSION \
-  org.opencontainers.image.source="https://github.com/unb-libraries/docker-simplesamlphp"
+  org.opencontainers.image.created="$BUILD_DATE" \
+  org.opencontainers.image.description="Image for local SAML authentication." \
+  org.opencontainers.image.revision="$VCS_REF" \
+  org.opencontainers.image.source="https://github.com/unb-libraries/docker-simplesamlphp" \
+  org.opencontainers.image.vendor="University of New Brunswick Libraries" \
+  org.opencontainers.image.version="$VERSION"
